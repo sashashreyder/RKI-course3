@@ -1,0 +1,86 @@
+{
+    "title": "Мой дом / My Home",
+    "categories": [
+      {
+        "name": "Nouns",
+        "items": [
+          { "word": "балкон", "ipa": "[bahl-KON]", "meaning": "balcony (m.)", "example": "балконы" },
+          { "word": "ванная", "ipa": "[VAH-nah-ya]", "meaning": "bathroom (f.)", "example": "ва́нные" },
+          { "word": "гараж", "ipa": "[gah-RAHSH]", "meaning": "garage (m.)", "example": "гаражи́" },
+          { "word": "гостиная", "ipa": "[gah-STEE-nah-ya]", "meaning": "living room (f.)", "example": "гости́ные" },
+          { "word": "дверь", "ipa": "[dvyer’]", "meaning": "door (f.)", "example": "две́ри" },
+          { "word": "деревня", "ipa": "[dee-RZOV-nya]", "meaning": "village (f.)", "example": "дере́вни" },
+          { "word": "квартал", "ipa": "[kvar-TAHL]", "meaning": "block, district (m.)", "example": "кварта́лы" },
+          { "word": "квартира", "ipa": "[kvar-TEE-rah]", "meaning": "apartment (f.)", "example": "кварти́ры" },
+          { "word": "комната", "ipa": "[KOM-nah-tah]", "meaning": "room (f.)", "example": "ко́мнаты" },
+          { "word": "крыша", "ipa": "[KRY-sha]", "meaning": "roof (f.)", "example": "кры́ши" },
+          { "word": "кухня", "ipa": "[KOOKH-nya]", "meaning": "kitchen (f.)", "example": "ку́хни" },
+          { "word": "лестница", "ipa": "[LYES-nye-tsa]", "meaning": "stairs (f.)", "example": "ле́стницы" },
+          { "word": "лифт", "ipa": "[lift]", "meaning": "elevator (m.)", "example": "лифты" },
+          { "word": "подъезд", "ipa": "[pad-YEZD]", "meaning": "entrance, porch (m.)", "example": "подъе́зды" },
+          { "word": "пол", "ipa": "[pol]", "meaning": "floor (m.)", "example": "полы́" },
+          { "word": "потолок", "ipa": "[pah-tah-LOK]", "meaning": "ceiling (m.)", "example": "потолки́" },
+          { "word": "спальня", "ipa": "[SPAL’-nya]", "meaning": "bedroom (f.)", "example": "спа́льни" },
+          { "word": "стена", "ipa": "[stee-NAH]", "meaning": "wall (f.)", "example": "сте́ны" },
+          { "word": "туалет", "ipa": "[too-ah-LYET]", "meaning": "toilet (m.)", "example": "туале́ты" },
+          { "word": "этаж", "ipa": "[ee-TAHSH]", "meaning": "floor, level (m.)", "example": "эта́жи" }
+        ]
+      },
+      {
+        "name": "Verbs",
+        "items": [
+          { "word": "брать", "ipa": "[brat’]", "meaning": "to take", "example": "он/она берёт" },
+          { "word": "готовить", "ipa": "[gah-TO-veet’]", "meaning": "to cook", "example": "он/она гото́вит" },
+          { "word": "закрывать", "ipa": "[za-kry-VAT’]", "meaning": "to close", "example": "он/она закрыва́ет" },
+          { "word": "красить", "ipa": "[KRA-seet’]", "meaning": "to paint", "example": "он/она кра́сит" },
+          { "word": "мыть", "ipa": "[myt’]", "meaning": "to wash", "example": "он/она мо́ет" },
+          { "word": "открывать", "ipa": "[aht-kry-VAT’]", "meaning": "to open", "example": "он/она открыва́ет" },
+          { "word": "снимать", "ipa": "[snee-MAT’]", "meaning": "to rent", "example": "он/она снима́ет" },
+          { "word": "спать", "ipa": "[spat’]", "meaning": "to sleep", "example": "он/она спит" },
+          { "word": "убирать", "ipa": "[oo-bee-RAT’]", "meaning": "to clean", "example": "он/она убира́ет" },
+          { "word": "есть", "ipa": "[yest’]", "meaning": "to eat", "example": "он/она ест" }
+        ]
+      },
+      {
+        "name": "Adjectives",
+        "items": [
+          { "word": "грязный", "ipa": "[GRYAZ-nyy]", "meaning": "dirty", "example": "—" },
+          { "word": "дешёвый", "ipa": "[dee-SHO-vyy]", "meaning": "cheap", "example": "—" },
+          { "word": "дорогой", "ipa": "[da-ra-GOY]", "meaning": "expensive", "example": "—" },
+          { "word": "новый", "ipa": "[NO-vyy]", "meaning": "new", "example": "—" },
+          { "word": "полный", "ipa": "[POL-nyy]", "meaning": "full", "example": "—" },
+          { "word": "просторный", "ipa": "[pra-STOR-nyy]", "meaning": "spacious", "example": "—" },
+          { "word": "пустой", "ipa": "[poos-TOY]", "meaning": "empty", "example": "—" },
+          { "word": "ремонтный", "ipa": "[ree-MONT-nyy]", "meaning": "repair (adj.)", "example": "—" },
+          { "word": "современный", "ipa": "[so-vre-MEN-nyy]", "meaning": "modern", "example": "—" },
+          { "word": "старый", "ipa": "[STAH-ryy]", "meaning": "old", "example": "—" },
+          { "word": "тихий", "ipa": "[TEE-kheey]", "meaning": "quiet", "example": "—" },
+          { "word": "удобный", "ipa": "[oo-DOB-nyy]", "meaning": "comfortable", "example": "—" },
+          { "word": "уютный", "ipa": "[oo-YOOT-nyy]", "meaning": "cozy", "example": "—" },
+          { "word": "чистый", "ipa": "[CHEES-tyy]", "meaning": "clean", "example": "—" },
+          { "word": "шумный", "ipa": "[SHOOM-nyy]", "meaning": "noisy", "example": "—" }
+        ]
+      },
+      {
+        "name": "Phrases",
+        "items": [
+          { "word": "Убери это на место.", "ipa": "[oo-bee-REE EH-ta na MYE-sta]", "meaning": "Put this back in its place.", "example": "—" },
+          { "word": "Чей это дом?", "ipa": "[CHEY EH-ta dom?]", "meaning": "Whose house is this?", "example": "—" },
+          { "word": "Я ищу свой ключ.", "ipa": "[ya ee-SCHOO svoy klyuch]", "meaning": "I am looking for my key.", "example": "—" },
+          { "word": "Включи свет, пожалуйста.", "ipa": "[vklyu-CHEE svet, pa-ZHA-lu-sta]", "meaning": "Turn on the light, please.", "example": "—" },
+          { "word": "Выключи телевизор.", "ipa": "[vy-KLYU-chee tee-lee-VEE-zor]", "meaning": "Turn off the TV.", "example": "—" },
+          { "word": "Где можно помыть руки?", "ipa": "[GDYE MOZH-nah pa-MYT' ROO-kee?]", "meaning": "Where can I wash my hands?", "example": "—" },
+          { "word": "Давай встретимся у входа / выхода.", "ipa": "[da-VAY VSTREET-eem-sya oo VHO-da / vy-KHO-da]", "meaning": "Let's meet at the entrance / exit.", "example": "—" },
+          { "word": "Здесь есть интернет?", "ipa": "[ZDYESS' yest' een-ter-NYET?]", "meaning": "Is there internet here?", "example": "—" },
+          { "word": "Какой у тебя пароль от Wi-Fi?", "ipa": "[ka-KOY oo tee-BYA pa-ROL' ot wi-fi?]", "meaning": "What is your Wi-Fi password?", "example": "—" },
+          { "word": "Мне нужно принять душ.", "ipa": "[MNYE NOOZH-nah pree-NYAT' doosh]", "meaning": "I need to take a shower.", "example": "—" },
+          { "word": "Можно войти?", "ipa": "[MOZH-nah vay-TEE?]", "meaning": "Can I come in?", "example": "—" },
+          { "word": "Мусор нужно выбросить.", "ipa": "[MOO-sor NOOZH-nah VY-bra-seet']", "meaning": "The trash needs to be thrown out.", "example": "—" },
+          { "word": "Отойди от двери.", "ipa": "[a-tay-DEE ot DVE-ree]", "meaning": "Move away from the door.", "example": "—" },
+          { "word": "Привет, проходи.", "ipa": "[pree-VYET, pra-ha-DEE]", "meaning": "Hello, come in.", "example": "—" },
+          { "word": "Собери свои вещи.", "ipa": "[sa-bee-REE sva-YE VYE-schee]", "meaning": "Pack your things.", "example": "—" }
+        ]
+      }
+    ]
+  }
+  
